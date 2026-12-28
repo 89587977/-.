@@ -1,0 +1,994 @@
+[
+  {
+    "id": "GW-132-01",
+    "name": "长城 导师1号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Corona Especial",
+      "长度": "152毫米",
+      "环径": "38",
+      "包装": "木盒，25支/盒",
+      "浓度": "★★★★☆"
+    },
+    "flavorTags": [
+      "焦香",
+      "焦甜香",
+      "树脂香",
+      "花香",
+      "奶香",
+      "烘焙香"
+    ],
+    "giftTags": [
+      "132系列",
+      "国内首款特级皇冠",
+      "书型礼盒"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-02.jpg",
+    "accentColor": "#9C2F28",
+    "ownerNote": "书型木盒仪式感十足，898 排列规整；152mm 细长皇冠尺码，焦甜与奶香层次柔和，适合正式商务礼赠或慢品。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-132-02",
+    "name": "长城 导师2号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Box-Pressed Robustos",
+      "长度": "124毫米",
+      "环径": "50",
+      "包装": "木盒，25支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "Cigar Journal 90分"
+    },
+    "flavorTags": [
+      "坚果",
+      "木香",
+      "焦甜香",
+      "咖啡香",
+      "烘焙香"
+    ],
+    "giftTags": [
+      "132系列",
+      "方型罗布图",
+      "90分佳作"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-03.jpg",
+    "accentColor": "#8C2C24",
+    "ownerNote": "方型罗布图（CJ 90分），橡木桶发酵带来稳健的坚果与咖啡烘焙香，日常商务招待或自留口粮都稳妥。",
+    "featured": true,
+    "giftBox": false
+  },
+  {
+    "id": "GW-132-03",
+    "name": "长城 导师6号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Petit Robusto",
+      "长度": "110毫米",
+      "环径": "54",
+      "包装": "木盒，25支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "坚果",
+      "花香",
+      "烘烤香",
+      "焦甜香"
+    ],
+    "giftTags": [
+      "132系列",
+      "小罗布图口粮",
+      "推拉开盒"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-04.jpg",
+    "accentColor": "#A23A2E",
+    "ownerNote": "110mm 大环径（54环）小罗布图，推拉木盒拿取顺手；烟气饱满顺滑，适合茶歇或聚会 40 分钟左右的惬意时段。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-132-04",
+    "name": "长城 导师7号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Petit Corona",
+      "长度": "110毫米",
+      "环径": "42",
+      "包装": "木盒，25支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "坚果",
+      "树脂香",
+      "花香",
+      "蜜甜香"
+    ],
+    "giftTags": [
+      "132系列",
+      "小皇冠口粮",
+      "日常享用"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-05.jpg",
+    "accentColor": "#A83E30",
+    "ownerNote": "经典小皇冠尺码（110mm / 42环），长短适中、蜜甜花香清爽，日常放松或入门体验很友好。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-132-05",
+    "name": "长城 132益川老坊3",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "亥猪",
+      "长度": "118毫米",
+      "环径": "56",
+      "包装": "纸盒，5支/盒（25支/条）",
+      "浓度": "★★★☆☆",
+      "评分": "Cigar Journal 89分"
+    },
+    "flavorTags": [
+      "木香",
+      "清甜香",
+      "可可",
+      "烘焙香"
+    ],
+    "giftTags": [
+      "132系列",
+      "中式盘辫",
+      "云南烟叶"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-06.jpg",
+    "accentColor": "#B54132",
+    "ownerNote": "中式盘辫茄帽很有辨识度，采用云南烟叶与古法发酵（CJ 89分）；木香与可可清甜感明显，5 支盒装方便尝鲜。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-132-06",
+    "name": "长城 132奇迹",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Wide Churchill",
+      "长度": "130毫米",
+      "环径": "55",
+      "包装": "纸盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "CJ 89分 / CL 90分"
+    },
+    "flavorTags": [
+      "焦甜香",
+      "豆香",
+      "坚果",
+      "甘草",
+      "皮革"
+    ],
+    "giftTags": [
+      "132系列",
+      "宽丘尺寸",
+      "中国红礼盒"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-07.jpg",
+    "accentColor": "#C63226",
+    "ownerNote": "宽丘尺寸（130mm / 55环），焦甜、豆香与坚果感均衡（CJ 89分 / CL 90分），不少老茄客常备的口粮款。",
+    "featured": true,
+    "giftBox": false
+  },
+  {
+    "id": "GW-132-07",
+    "name": "长城 132记忆",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Robusto",
+      "长度": "124毫米",
+      "环径": "50",
+      "包装": "纸盒，25支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "焦甜香",
+      "蜜甜香",
+      "木香",
+      "烘烤香",
+      "坚果"
+    ],
+    "giftTags": [
+      "132系列",
+      "高性价比",
+      "经典罗布图"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-08.jpg",
+    "accentColor": "#C0372B",
+    "ownerNote": "经典罗布图（124mm / 50环），中国红盒装耐看大方；橡木桶发酵带来的焦甜与蜜香适口，性价比高。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-132-08",
+    "name": "长城 传奇3号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Churchill",
+      "长度": "178毫米",
+      "环径": "47",
+      "包装": "木盒，5支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "木香",
+      "焦甜香",
+      "花香",
+      "桂香",
+      "米香"
+    ],
+    "giftTags": [
+      "132系列",
+      "高端礼品茄",
+      "智能调湿木盒"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-09.jpg",
+    "accentColor": "#8C253E",
+    "ownerNote": "自带微型养护柜的书形木盒，5 支丘吉尔规格；木香与淡淡桂香米香协调，体面大气的高端礼品选择。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-132-09",
+    "name": "长城 5支传奇1号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Torpedo",
+      "长度": "105毫米",
+      "环径": "58",
+      "包装": "木盒，5支/盒（铝管）",
+      "浓度": "★★★☆☆",
+      "评分": "CigarsLover 89分"
+    },
+    "flavorTags": [
+      "木香",
+      "花香",
+      "豆香",
+      "坚果"
+    ],
+    "giftTags": [
+      "132系列",
+      "中国首款鱼雷",
+      "铝管便携"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-10.jpg",
+    "accentColor": "#B43129",
+    "ownerNote": "木质礼盒配 5 支独立铝管鱼雷（CL 89分），短粗大环径方便出差随身携带，送礼与短时品鉴兼顾。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-132-10",
+    "name": "长城 132秘制",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "毛式",
+      "长度": "110毫米",
+      "环径": "38",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★★☆"
+    },
+    "flavorTags": [
+      "桂香",
+      "清甜香",
+      "花香",
+      "木香"
+    ],
+    "giftTags": [
+      "132系列",
+      "预剪口",
+      "经典毛式"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-11.jpg",
+    "accentColor": "#8C5830",
+    "ownerNote": "还原经典 132 小组毛式规格，预剪口设计免剪即享；桂香、花茶与木香清雅柔和，颇具历史情怀。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-132-11",
+    "name": "长城 红色132",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "132系列",
+    "specs": {
+      "型号": "Petit Corona",
+      "长度": "90毫米",
+      "环径": "43",
+      "包装": "铁盒，5支/盒",
+      "浓度": "★★☆☆☆"
+    },
+    "flavorTags": [
+      "桂香",
+      "花香",
+      "木香",
+      "甜味"
+    ],
+    "giftTags": [
+      "132系列",
+      "餐前伴侣",
+      "铁盒便携"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-12.jpg",
+    "accentColor": "#C42A24",
+    "ownerNote": "90mm 短支小铁盒（5支装），口感轻柔带桂花与甜味，约 30 分钟即可轻松享完，适合餐前或新手尝鲜。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-INT-01",
+    "name": "长城 揽胜1号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国际系列",
+    "specs": {
+      "型号": "Canonazo",
+      "长度": "150毫米",
+      "环径": "52",
+      "包装": "纸盒，10支/盒",
+      "浓度": "★★★★☆",
+      "评分": "Cigar Journal 89分"
+    },
+    "flavorTags": [
+      "木香",
+      "胡椒",
+      "甜味",
+      "香草味",
+      "红茶香"
+    ],
+    "giftTags": [
+      "国际系列",
+      "黑金风格",
+      "联合开发"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-14.jpg",
+    "accentColor": "#2C2B28",
+    "ownerNote": "长城与西班牙塔巴克莱拉联合开发的黑金力作（CJ 89分）；木香、胡椒与红茶香交织，适合偏好中等偏浓层次的茄客。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-INT-02",
+    "name": "长城 揽胜2号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国际系列",
+    "specs": {
+      "型号": "Gran Robusto",
+      "长度": "130毫米",
+      "环径": "52",
+      "包装": "纸盒，20支/盒",
+      "浓度": "★★★★☆",
+      "评分": "Cigar Journal 91分"
+    },
+    "flavorTags": [
+      "焦甜香",
+      "花香",
+      "坚果",
+      "烘烤香",
+      "木香"
+    ],
+    "giftTags": [
+      "国际系列",
+      "旗尾设计",
+      "20支畅享"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-15.jpg",
+    "accentColor": "#332E27",
+    "ownerNote": "独有旗尾造型设计，20 支大盒装更实惠（CJ 91分）；中多混配烟叶，坚果与焦甜烘烤香层层铺开。",
+    "featured": false,
+    "giftBox": false
+  },
+  {
+    "id": "GW-INT-03",
+    "name": "长城 揽胜3号经典",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国际系列",
+    "specs": {
+      "型号": "Robusto",
+      "长度": "124毫米",
+      "环径": "50",
+      "包装": "纸盒，10支/盒",
+      "浓度": "★★☆☆☆",
+      "评分": "CigarsLover 93分"
+    },
+    "flavorTags": [
+      "木香",
+      "花香",
+      "清甜香"
+    ],
+    "giftTags": [
+      "国际系列",
+      "93分冠军",
+      "日常口粮"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-16.jpg",
+    "accentColor": "#C4B48C",
+    "ownerNote": "2024 年 CL 盲评 93 分口碑款，2 星轻柔浓度；木香与清甜花香干净顺口，是日常口粮与新手进阶的高分之选。",
+    "featured": true,
+    "giftBox": false
+  },
+  {
+    "id": "GW-INT-04",
+    "name": "长城 唯佳金字塔",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国际系列",
+    "specs": {
+      "型号": "Pyramid",
+      "长度": "152毫米",
+      "环径": "52",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "CJ 92分 / 全球TOP25"
+    },
+    "flavorTags": [
+      "木香",
+      "辛香",
+      "奶香",
+      "坚果",
+      "肉桂香"
+    ],
+    "giftTags": [
+      "国际系列",
+      "全球TOP25",
+      "中西联合"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-17.jpg",
+    "accentColor": "#8C2C2A",
+    "ownerNote": "全球 TOP25（排名 13 / CJ 92分），木盒 10 支金字塔尖头造型；奶香、坚果与肉桂辛香优雅克制，送礼体面。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-INT-05",
+    "name": "长城 唯佳大皇冠",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国际系列",
+    "specs": {
+      "型号": "Coronas Gorda",
+      "长度": "143毫米",
+      "环径": "48",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "Cigar Journal 91分"
+    },
+    "flavorTags": [
+      "木香",
+      "焦香",
+      "花香",
+      "烘烤香"
+    ],
+    "giftTags": [
+      "国际系列",
+      "中魂西韵",
+      "91分佳作"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-18.jpg",
+    "accentColor": "#9C3F3B",
+    "ownerNote": "中西方大师共研的大皇冠规格（CJ 91分），10 支清爽白金木盒装，木香、焦香与花香平衡度出色。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-01",
+    "name": "长城 GL1号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Double Corona",
+      "长度": "194毫米",
+      "环径": "48",
+      "包装": "木盒，5支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "Cigar Journal 95分"
+    },
+    "flavorTags": [
+      "姜饼",
+      "甘草",
+      "坚果",
+      "甜饼干",
+      "木香",
+      "烘焙香",
+      "可可",
+      "皮革"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "95分标杆",
+      "高端稀缺"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-20.jpg",
+    "accentColor": "#B88628",
+    "ownerNote": "长城国礼系列旗舰标杆，CJ 盲评 95 分；194mm 双皇冠尺码，姜饼、坚果、可可与皮革气息极其醇厚，适合重磅礼赠与收藏。",
+    "featured": true,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-02",
+    "name": "长城 GL2号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Robusto Grande",
+      "长度": "150毫米",
+      "环径": "58",
+      "包装": "瓷罐，15支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "Cigar Journal 91分"
+    },
+    "flavorTags": [
+      "树脂香",
+      "花香",
+      "蜜甜香",
+      "烘烤香",
+      "谷物香",
+      "木香"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "瓷罐精养",
+      "超大环径"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-21.jpg",
+    "accentColor": "#C49C42",
+    "ownerNote": "瓷罐 15 支精养装，58 超大环径（CJ 91分）；树脂花香与谷物蜜甜感饱满，摆放收藏与节庆送礼皆宜。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-03",
+    "name": "长城 GL3号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Toro",
+      "长度": "156毫米",
+      "环径": "54",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "CigarsLover 92分"
+    },
+    "flavorTags": [
+      "坚果",
+      "蜜甜香",
+      "豆香",
+      "烘烤香",
+      "皮革"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "大师长辫",
+      "三年窖藏"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-22.jpg",
+    "accentColor": "#A86C2A",
+    "ownerNote": "月派创始人领衔卷制的长辫限量款（CL 92分），三年窖藏醇甜润绵，木盒 10 支装极具收藏辨识度。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-04",
+    "name": "长城 GJ5号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Lancero",
+      "长度": "190毫米",
+      "环径": "38",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "CJ 92分 / 2024 TOP16"
+    },
+    "flavorTags": [
+      "木香",
+      "焦甜香",
+      "脂粉香",
+      "奶香",
+      "咖啡香",
+      "可可"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "长矛规格",
+      "限量收藏"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-23.jpg",
+    "accentColor": "#8C4828",
+    "ownerNote": "修长 190mm / 38 环长矛规格（CJ 92分 / 2024 TOP16）；脂粉奶香与咖啡可可层次细腻，深受老饕青睐。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-05",
+    "name": "长城 GJ6号",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Salomon",
+      "长度": "184毫米",
+      "环径": "57",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "Cigar Journal 91分"
+    },
+    "flavorTags": [
+      "豆香",
+      "奶香",
+      "烘烤香",
+      "坚果",
+      "咖啡香"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "所罗门异型",
+      "礼赠典藏"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-24.jpg",
+    "accentColor": "#7B4424",
+    "ownerNote": "中国首款所罗门异型雪茄（CJ 91分），两头收尖气场十足；豆香、奶香与坚果烘烤味柔和饱满，高端宴请佳品。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-06",
+    "name": "长城 胜利",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Toro",
+      "长度": "152毫米",
+      "环径": "53",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆",
+      "评分": "CigarsLover 91分"
+    },
+    "flavorTags": [
+      "木香",
+      "豆香",
+      "花香",
+      "干草香",
+      "坚果",
+      "黑胡椒"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "抗战纪念版",
+      "历史典藏"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-25.jpg",
+    "accentColor": "#B42C24",
+    "ownerNote": "抗战胜利纪念版木盒（CL 91分），152mm / 53 环；木香、干草与微胡椒感稳重耐抽，适合纪念收藏与礼赠。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-07",
+    "name": "长城 GJ1958",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Robusto Grande",
+      "长度": "158毫米",
+      "环径": "54",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "坚果",
+      "可可",
+      "木香",
+      "焦甜香",
+      "胡椒",
+      "黑咖啡"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "双色茄衣",
+      "湖南桑植烟叶"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-26.jpg",
+    "accentColor": "#6B3820",
+    "ownerNote": "特别推荐湖南客群：采用湖南桑植烟叶入芯、国内首创双色茄衣，双层漆面木盒极具湖湘纪念价值与辨识度。",
+    "featured": true,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-08",
+    "name": "长城 GJ1964",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "异形毛氏规格",
+      "长度": "129毫米",
+      "环径": "52",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "树脂香",
+      "焦甜香",
+      "烘烤香"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "梯形木盒",
+      "两端预开口"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-27.jpg",
+    "accentColor": "#8C3D24",
+    "ownerNote": "梯形木盒装，头尾收锥且两端预开口的异形毛氏规格；树脂与焦甜烘烤香醇和，工艺与外观均独具匠心。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-09",
+    "name": "长城 GJ1972",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "109",
+      "长度": "184毫米",
+      "环径": "50",
+      "包装": "陶瓷，10支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "木香",
+      "花香",
+      "咖啡香",
+      "可可",
+      "焦糖香",
+      "烘烤香",
+      "树脂香"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "红金骨瓷盒",
+      "破冰纪念"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-28.jpg",
+    "accentColor": "#9C2428",
+    "ownerNote": "红金骨瓷多功能盒（储藏盒兼烟灰缸），怀旧报纸包支设计；1972 年历史纪念款，非常适合作为特别商务礼。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-10",
+    "name": "长城 GX雄狮荣耀",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Toro",
+      "长度": "165毫米",
+      "环径": "52",
+      "包装": "木盒，20支/盒",
+      "浓度": "★★★☆☆"
+    },
+    "flavorTags": [
+      "蜜甜香",
+      "花香",
+      "树脂香",
+      "奶香",
+      "坚果",
+      "辛香",
+      "木香"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "喀麦隆烟叶",
+      "全球限量"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-29.jpg",
+    "accentColor": "#5C2E14",
+    "ownerNote": "首款喀麦隆烟叶核心配方，木盒 20 支限量款；蜜甜、花香与柔和辛香层次丰富，气派稳重。",
+    "featured": false,
+    "giftBox": true
+  },
+  {
+    "id": "GW-GL-11",
+    "name": "长城 生肖版·马年",
+    "category": "cigar",
+    "cabinetNode": "Interactive_CigarHumidor",
+    "brand": "长城雪茄",
+    "origin": "中国 · 四川什邡",
+    "series": "国礼系列",
+    "specs": {
+      "型号": "Edmundo",
+      "长度": "135毫米",
+      "环径": "53",
+      "包装": "木盒，10支/盒",
+      "浓度": "★★★★☆",
+      "评分": "Cigar Journal 89分"
+    },
+    "flavorTags": [
+      "烘烤香",
+      "花香",
+      "树脂香",
+      "焦甜香",
+      "木香",
+      "豆香",
+      "坚果",
+      "蜜甜香"
+    ],
+    "giftTags": [
+      "国礼系列",
+      "2026马年限量",
+      "生肖首轮收官"
+    ],
+    "priceDisplayMode": "inquiry",
+    "referencePrice": null,
+    "inquiryText": "私信询问价格",
+    "image": "./images/cigars/cigar-30.jpg",
+    "accentColor": "#A66A24",
+    "ownerNote": "2026 马年生肖限量版（生肖系列首轮收官之作，CJ 89分）；木盒 10 支装，纪念属性强，适合年礼与珍藏。",
+    "featured": true,
+    "giftBox": true
+  }
+]

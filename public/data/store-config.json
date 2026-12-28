@@ -1,0 +1,20 @@
+{
+  "storeName": "石小姐名酒荟",
+  "storeSubtitle": "老酒藏馆与品鉴沙龙",
+  "slogan": "藏于邵东的一方微醺雅室",
+  "region": "湖南省邵阳市邵东市 昭阳大道5-8号石小姐名酒荟",
+  "businessHours": "欢迎电话或微信预约到店品鉴",
+  "complianceNotice": "本店为湖南实体持证经营商户，持有合法营业执照及烟草专卖零售许可证。本站仅作实体店藏品数字展示与品鉴交流，不开展线上交易或直邮服务，未满 18 周岁禁止浏览。欢迎莅临门店查验原件。",
+  "disclaimer": "藏品年份、批次与品相以门店实物为准；部分稀缺款随行情波动，未标价款式请私信询价，不构成线上交易承诺。",
+  "contacts": {
+    "wechatId": "shijieqin521",
+    "wechatQrImage": "./images/brand/wechat-qr.jpg",
+    "wecomUrl": "",
+    "whatsappNumber": "",
+    "phone": "15873923533"
+  },
+  "map": {
+    "amapUrl": "https://uri.amap.com/search?keyword=湖南省邵阳市邵东市昭阳大道5-8号石小姐名酒荟",
+    "baiduUrl": "https://api.map.baidu.com/geocoder?address=湖南省邵阳市邵东市昭阳大道5-8号石小姐名酒荟&output=html"
+  }
+}

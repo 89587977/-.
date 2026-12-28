@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0d0907;
+    color: #f7f2e8;
+    font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: 'Songti SC', STSong, 'Noto Serif SC', SimSun, Georgia, serif;
+}
+
+/* 复古宣纸卡片（计划书 Token：#F2EADF + 哑光鎏金细边） */
+.paper-sheet {
+  background-color: #f2eadf;
+  background-image: linear-gradient(155deg, #faf6f0 0%, #f2eadf 58%, #e8dbc6 100%);
+  color: #261b14;
+  border: 1px solid rgba(212, 175, 55, 0.36);
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.paper-neatline {
+  position: relative;
+}
+.paper-neatline::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* 顶部深胡桃木毛玻璃导航条 */
+.paper-bar {
+  background: rgba(18, 12, 9, 0.82);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  color: #f7f2e8;
+  border-color: rgba(212, 175, 55, 0.22);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* 底部深胡桃木 Dock */
+.kraft-bar {
+  background: rgba(22, 15, 11, 0.86);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  color: #f7f2e8;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(233, 203, 107, 0.16);
+}
+
+/* 哑光鎏金主按钮（计划书 Token：#D4AF37 / #E9CB6B） */
+.seal-button,
+.gilt-button {
+  background: linear-gradient(135deg, #e9cb6b 0%, #d4af37 58%, #b89124 100%);
+  color: #1a120a;
+  border: 1px solid rgba(233, 203, 107, 0.55);
+  box-shadow:
+    0 6px 20px rgba(212, 175, 55, 0.22),
+    inset 0 1px 0 rgba(255, 248, 214, 0.65);
+}
+.seal-button:hover,
+.gilt-button:hover {
+  filter: brightness(1.06);
+}
+.seal-button:active,
+.gilt-button:active {
+  transform: scale(0.98);
+}
+
+.glass-panel {
+  background: rgba(22, 15, 11, 0.82);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  color: #f7f2e8;
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+
+.parchment-card {
+  background: linear-gradient(155deg, #faf6f0 0%, #f2eadf 55%, #e8dbc6 100%);
+  color: #261b14;
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.58);
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 10px);
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.28);
+  border-radius: 9999px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.48);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-fade-x {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14px, #000 calc(100% - 14px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 14px, #000 calc(100% - 14px), transparent 100%);
+}
+
+.tilt-shift-vignette {
+  background: radial-gradient(
+    ellipse 74% 70% at 50% 48%,
+    rgba(0, 0, 0, 0) 56%,
+    rgba(13, 9, 7, 0.42) 100%
+  );
+}
+
+@keyframes paperRiseIn {
+  from {
+    transform: translateY(14px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+.animate-fade-scale {
+  animation: paperRiseIn 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.animate-sheet-up {
+  animation: sheetSlideUp 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-scale,
+  .animate-sheet-up {
+    animation: none !important;
+  }
+}
+
